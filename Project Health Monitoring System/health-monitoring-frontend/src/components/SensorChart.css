@@ -1,0 +1,13 @@
+/* SensorChart.css */
+.sensor-chart {
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #668e31;
+    font-size: 18px;
+    border-radius: 10px;
+    background-color: #0f172a;
+    border: 1px dashed #38bdf8;
+  }
+  
